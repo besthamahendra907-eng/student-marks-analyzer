@@ -7,5 +7,7 @@ A beginner Python project that uses NumPy to analyse student marks.
 - Finds the topper
 
 ## How to run
+```
 pip install numpy
-python marks.py
+python Marks.py
+```
